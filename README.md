@@ -27,7 +27,7 @@ http://localhost:8501
 
 ---
 
-## 📁 Project Structure
+📁 Project Structure
 ├── app.py                      # Main Streamlit application
 ├── health_analytics.db         # SQLite health database
 ├── requirements.txt            # Python dependencies
