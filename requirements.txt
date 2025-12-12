@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+groq
+pydantic
+python-dotenv

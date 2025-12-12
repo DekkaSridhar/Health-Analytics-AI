@@ -1,0 +1,512 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main container - Cappuccino background */
+.main {
+    background: linear-gradient(135deg, #f5f1e8 0%, #e8dfd3 100%);
+    padding: 2.5rem;
+}
+
+/* Typography */
+.main-header {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #2d1b0f;
+    text-align: center;
+    padding: 1rem 0;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+.sub-header {
+    font-size: 1.1rem;
+    color: #5d4a3a;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-weight: 400;
+}
+
+h1, h2, h3 {
+    color: #2d1b0f !important;
+    font-weight: 600 !important;
+}
+
+h4, h5, h6 {
+    color: #3a2a1a !important;
+    font-weight: 600 !important;
+}
+
+p, span, div, label {
+    color: #4a3728 !important;
+}
+
+/* Card designs */
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 2px 8px rgba(45, 27, 15, 0.08);
+    margin: 1.25rem 0;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(212, 197, 179, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 27, 15, 0.12);
+}
+
+.card h3 {
+    color: #2d1b0f !important;
+    font-weight: 600 !important;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.card p {
+    color: #4a3728 !important;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+/* Insight box */
+.insight-box {
+    background: linear-gradient(135deg, #fafaf9 0%, #f5f3f0 100%);
+    border-left: 4px solid #7c5295;
+    padding: 1.75rem;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    box-shadow: 0 2px 8px rgba(124, 82, 149, 0.08);
+}
+
+.insight-box h3 {
+    color: #5a3a75 !important;
+    font-weight: 600 !important;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.insight-box p, .insight-box li, .insight-box div {
+    color: #2d1b0f !important;
+    line-height: 1.7;
+}
+
+/* Warning box */
+.warning-box {
+    background: #fffbf0;
+    border-left: 4px solid #f59e0b;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.08);
+}
+
+.warning-box h4, .warning-box p {
+    color: #7c4a03 !important;
+}
+
+/* SQL code box - Updated to match cappuccino theme */
+.sql-box {
+    background: linear-gradient(135deg, #f8f5f0 0%, #f0e9df 100%);
+    border: 2px solid #d4c5b3;
+    border-radius: 10px;
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+    box-shadow: 0 2px 8px rgba(45, 27, 15, 0.08);
+}
+
+.sql-box code {
+    background: transparent !important;
+    color: #2d1b0f !important;
+}
+
+/* Streamlit messages */
+.stSuccess {
+    background-color: #d1fae5 !important;
+    color: #065f46 !important;
+    border-left: 4px solid #10b981 !important;
+    padding: 0.875rem !important;
+    border-radius: 6px !important;
+}
+
+.stInfo {
+    background-color: #dbeafe !important;
+    color: #1e3a8a !important;
+    border-left: 4px solid #3b82f6 !important;
+    padding: 0.875rem !important;
+    border-radius: 6px !important;
+}
+
+.stWarning {
+    background-color: #fff9e6 !important;
+    color: #7c4a03 !important;
+    border-left: 4px solid #f59e0b !important;
+    padding: 0.875rem !important;
+    border-radius: 6px !important;
+}
+
+.stError {
+    background-color: #fee2e2 !important;
+    color: #7f1d1d !important;
+    border-left: 4px solid #ef4444 !important;
+    padding: 0.875rem !important;
+    border-radius: 6px !important;
+}
+
+/* SIDEBAR - Clean dark theme */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    padding-top: 2rem !important;
+}
+
+/* Remove black bar at top */
+section[data-testid="stSidebar"]::before {
+    display: none;
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 1rem;
+}
+
+/* Sidebar close button - White X */
+section[data-testid="stSidebar"] button[kind="header"] {
+    color: #ffffff !important;
+}
+
+section[data-testid="stSidebar"] button[kind="header"]:hover {
+    color: #e2e8f0 !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+section[data-testid="stSidebar"] button[kind="header"] svg {
+    fill: #ffffff !important;
+}
+
+/* Sidebar branding */
+section[data-testid="stSidebar"] h2 {
+    color: #ffffff !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+}
+
+section[data-testid="stSidebar"] h3 {
+    color: #f1f5f9 !important;
+    font-weight: 600 !important;
+    font-size: 1.1rem !important;
+}
+
+section[data-testid="stSidebar"] p {
+    color: #cbd5e1 !important;
+}
+
+/* Sidebar inputs */
+section[data-testid="stSidebar"] label {
+    color: #f1f5f9 !important;
+    font-weight: 500 !important;
+    font-size: 0.9rem !important;
+}
+
+section[data-testid="stSidebar"] input[type="text"],
+section[data-testid="stSidebar"] input[type="password"] {
+    background-color: #334155 !important;
+    color: #ffffff !important;
+    border: 1px solid #475569 !important;
+    border-radius: 6px !important;
+    padding: 0.65rem !important;
+    font-weight: 400 !important;
+}
+
+section[data-testid="stSidebar"] input::placeholder {
+    color: #94a3b8 !important;
+}
+
+section[data-testid="stSidebar"] input:focus {
+    border-color: #667eea !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2) !important;
+}
+
+/* Sidebar buttons - Keep the gradient with hover glow */
+section[data-testid="stSidebar"] .stButton>button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    font-weight: 600 !important;
+    padding: 0.65rem 1.25rem !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3) !important;
+    transition: all 0.3s ease !important;
+}
+
+section[data-testid="stSidebar"] .stButton>button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5) !important;
+}
+
+/* Sidebar expander */
+section[data-testid="stSidebar"] .streamlit-expanderHeader {
+    background: rgba(51, 65, 85, 0.5) !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #475569 !important;
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+}
+
+section[data-testid="stSidebar"] .streamlit-expanderHeader:hover {
+    background: rgba(71, 85, 105, 0.7) !important;
+}
+
+section[data-testid="stSidebar"] .streamlit-expanderContent {
+    background: rgba(15, 23, 42, 0.4) !important;
+    border: 1px solid #334155 !important;
+    border-radius: 0 0 6px 6px !important;
+}
+
+/* Make text white in sidebar expander content */
+section[data-testid="stSidebar"] .streamlit-expanderContent p,
+section[data-testid="stSidebar"] .streamlit-expanderContent li,
+section[data-testid="stSidebar"] .streamlit-expanderContent strong,
+section[data-testid="stSidebar"] .streamlit-expanderContent span,
+section[data-testid="stSidebar"] .streamlit-expanderContent div {
+    color: #ffffff !important;
+}
+
+/* Status badge */
+.status-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    margin: 0.75rem 0 1.25rem 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.status-connected {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #ffffff;
+}
+
+.status-disconnected {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: #ffffff;
+}
+
+/* Main text input - Updated to match cappuccino theme */
+.main .stTextArea textarea {
+    background: linear-gradient(135deg, #faf8f5 0%, #f5f0e8 100%) !important;
+    color: #2d1b0f !important;
+    border: 2px solid #d4c5b3 !important;
+    border-radius: 10px !important;
+    padding: 0.875rem !important;
+    font-size: 0.95rem !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    min-height: 110px !important;
+}
+
+.main .stTextArea textarea::placeholder {
+    color: #8b7a6a !important;
+    font-style: normal;
+}
+
+.main .stTextArea textarea:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15) !important;
+    outline: none !important;
+    background: #ffffff !important;
+}
+
+.main .stTextArea label {
+    color: #2d1b0f !important;
+    font-weight: 600 !important;
+    font-size: 1.15rem !important;
+    margin-bottom: 0.75rem !important;
+}
+
+/* Main buttons - Updated styling */
+.main .stButton>button {
+    border-radius: 8px !important;
+    padding: 0.65rem 1.25rem !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    transition: all 0.3s ease !important;
+    border: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Analyze Query button - White text on gradient */
+.main .stButton>button[kind="primary"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3) !important;
+}
+
+.main .stButton>button[kind="primary"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5) !important;
+}
+
+/* Clear button - Better styling with white text */
+.main .stButton>button[kind="secondary"] {
+    background: linear-gradient(135deg, #94a3b8 0%, #64748b 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(100, 116, 139, 0.3) !important;
+}
+
+.main .stButton>button[kind="secondary"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(100, 116, 139, 0.5) !important;
+}
+
+/* Metrics */
+[data-testid="stMetricValue"] {
+    color: #2d1b0f !important;
+    font-size: 1.6rem !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #5d4a3a !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+}
+
+/* Tabs - Updated styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: rgba(240, 233, 223, 0.5);
+    padding: 0.5rem;
+    border-radius: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 0.65rem 1.25rem;
+    font-weight: 600;
+    color: #2d1b0f !important;
+    background: transparent;
+    font-size: 0.9rem;
+    border: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    background: rgba(102, 126, 234, 0.1) !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3) !important;
+}
+
+/* Progress bar */
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Code blocks */
+code {
+    background-color: #f5f0e8 !important;
+    color: #2d1b0f !important;
+    padding: 0.2rem 0.4rem !important;
+    border-radius: 3px !important;
+    font-family: 'Courier New', monospace !important;
+    font-size: 0.875rem !important;
+    border: 1px solid #d4c5b3 !important;
+}
+
+pre code {
+    background-color: #faf8f5 !important;
+    color: #2d1b0f !important;
+    display: block !important;
+    padding: 0.875rem !important;
+    border-radius: 6px !important;
+    border: 2px solid #d4c5b3 !important;
+}
+
+/* Spinner */
+.stSpinner > div {
+    border-top-color: #667eea !important;
+}
+
+/* Footer */
+.footer {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-top: 2.5rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(45, 27, 15, 0.08);
+    border: 1px solid rgba(212, 197, 179, 0.3);
+}
+
+.footer h4 {
+    color: #2d1b0f !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.5rem;
+}
+
+.footer p {
+    color: #5d4a3a !important;
+}
+
+/* Section divider */
+hr {
+    border: none;
+    border-top: 1px solid rgba(212, 197, 179, 0.4);
+    margin: 1.5rem 0;
+}
+
+/* Export buttons - Updated to match theme */
+.main .stDownloadButton>button,
+div[data-testid="column"] .stButton>button {
+    background: linear-gradient(135deg, #c9b8a0 0%, #a89479 100%) !important;
+    color: #2d1b0f !important;
+    border: 2px solid #9d8a6f !important;
+    font-weight: 600 !important;
+    padding: 0.65rem 1.25rem !important;
+    border-radius: 8px !important;
+    box-shadow: 0 3px 10px rgba(45, 27, 15, 0.15) !important;
+    transition: all 0.3s ease !important;
+}
+
+.main .stDownloadButton>button:hover,
+div[data-testid="column"] .stButton>button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 5px 15px rgba(45, 27, 15, 0.25) !important;
+    background: linear-gradient(135deg, #d4c5b3 0%, #b8a895 100%) !important;
+}
+
+/* Metric containers */
+div[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #fafaf9 0%, #f5f3f0 100%);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(212, 197, 179, 0.3);
+    box-shadow: 0 2px 6px rgba(45, 27, 15, 0.05);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card, .insight-box, .warning-box {
+    animation: fadeIn 0.4s ease-out;
+}
